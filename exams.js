@@ -45,7 +45,7 @@ function crop(q,year) {
   // Original PDF coordinates, in points. Use the source page as a sprite so every
   // printed character and diagram is also available in the full-page viewer.
   const [no,pg,top,height]=q;
-  return '<div class="exam-clip" style="aspect-ratio:505/'+height+'"><img draggable="false" alt="'+year+' 年第 '+no+' 题原题" src="'+towerArt['papers/'+pg+'.webp']+'" style="width:117.877%;left:-9.5%;top:'+(-100*top/height)+'%"></div>';
+  return '<div class="exam-clip" style="aspect-ratio:505/'+height+'"><img draggable="false" alt="'+year+' 年第 '+no+' 题原题" src="papers-'+pg+'.webp" style="width:117.877%;left:-9.5%;top:'+(-100*top/height)+'%"></div>';
 }
 function button(label,action,value='',primary=false){
   return '<button type="button" class="'+(primary?'primary':'sub')+'" data-ex="'+action+'" data-value="'+safe(value)+'">'+label+'</button>';
@@ -193,7 +193,7 @@ window.renderExams=function renderExams(host,api) {
       }
       case 'source':case 'zoom':{
         const q=PAPERS[year][sess.index];
-        const figure=act==='zoom'?crop(q,year):'<img src="'+towerArt['papers/'+q[1]+'.webp']+'" alt="原卷第 '+q[1]+' 页">';
+        const figure=act==='zoom'?crop(q,year):'<img src="papers-'+q[1]+'.webp" alt="原卷第 '+q[1]+' 页">';
         modal('<h2>'+year+' 年 · '+(act==='zoom'?'第 '+q[0]+' 题':'原卷第 '+q[1]+' 页')+'</h2><div class="exam-pan"><div class="exam-enlarged">'+figure+'</div></div><small>横向滑动查看完整公式。</small>');return;
       }
       default:return;

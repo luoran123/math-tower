@@ -20,7 +20,7 @@ window.LOWER = [
     "pitfall": "先看清趋向是负无穷。",
     "hint": "先判断两个因子各自的极限。",
     "formula": "当 |g(x)| ≤ M 且 f(x) → 0 时，f(x)g(x) → 0。",
-    "image": "originals/f1-2025-7.webp",
+    "image": "originals-f1-2025-7.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -49,7 +49,7 @@ window.LOWER = [
     "pitfall": "eˣ 和 cos x 的常数项抵消后，还需比较一次项。",
     "hint": "把减法拆成两个标准极限。",
     "formula": "f ∼ g ⇔ lim f/g = 1。",
-    "image": "originals/f1-2022-1.webp",
+    "image": "originals-f1-2022-1.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -78,7 +78,7 @@ window.LOWER = [
     "pitfall": "在差式中把 sin x 直接换成 x 会丢掉三次项。",
     "hint": "分子的一次项会相消。",
     "formula": "sin x = x − x³/6 + O(x⁵)。",
-    "image": "originals/f1-2024-3.webp",
+    "image": "originals-f1-2024-3.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -107,7 +107,7 @@ window.LOWER = [
     "pitfall": "单调数列若没有上界，并不能据此断言收敛。",
     "hint": "按 {aₙ} 是否有上界分类。",
     "formula": "单调有界数列必收敛。",
-    "image": "originals/f1-2023-1.webp",
+    "image": "originals-f1-2023-1.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -134,7 +134,7 @@ window.LOWER = [
     "pitfall": "取出 1/n 后，分母是 1+k/n。",
     "hint": "把 k/n 看作区间 [0,1] 的等分点。",
     "formula": "若 f 连续，(1/n)Σf(k/n) → ∫₀¹ f(t)dt。",
-    "image": "originals/f1-2024-7.webp",
+    "image": "originals-f1-2024-7.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -162,7 +162,7 @@ window.LOWER = [
     "pitfall": "取对数后算出的 6 还要取指数。",
     "hint": "先把幂指数移到对数前。",
     "formula": "aᵇ = exp(b ln a)，其中 a > 0。",
-    "image": "originals/f1-2024-11.webp",
+    "image": "originals-f1-2024-11.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -198,7 +198,7 @@ window.LOWER = [
     "pitfall": "√(a+b) 通常不等于 √a+√b。",
     "hint": "先分离有界振荡项，再处理两个大量的差。",
     "formula": "(√u−√v)(√u+√v) = u−v。",
-    "image": "originals/f1-2022-11.webp",
+    "image": "originals-f1-2022-11.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -234,7 +234,7 @@ window.LOWER = [
     "pitfall": "ln(1−x) 的二次项为负。",
     "hint": "分母的最低阶提示了分子要展开到哪一阶。",
     "formula": "ln(1+u) = u − u²/2 + o(u²)。",
-    "image": "originals/f1-2023-13.webp",
+    "image": "originals-f1-2023-13.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -278,7 +278,7 @@ window.LOWER = [
     "pitfall": "sin(t²) 的等价量是 t²；积分之后主项为 x³/3。",
     "hint": "先记积分为 I(x)，分别处理对数和积分。",
     "formula": "若 u → 0，有 ln(1+u) ∼ u。",
-    "image": "originals/f1-2025-15.webp",
+    "image": "originals-f1-2025-15.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -322,7 +322,7 @@ window.LOWER = [
     "pitfall": "首项可能大于 3/2，单调性从第二项起证明即可。",
     "hint": "先求二次函数 x(3−x) 的最大值。",
     "formula": "单调有界收敛定理；平方根在非负实数上连续。",
-    "image": "originals/f1-2020-20.webp",
+    "image": "originals-f1-2020-20.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -351,7 +351,7 @@ window.LOWER = [
     "pitfall": "约去绝对值时应区分符号。",
     "hint": "将 x²−1 分解，再比较两个单侧差商。",
     "formula": "f′(a) 存在 ⇔ 左右导数均存在且相等。",
-    "image": "originals/f2-2025-2.webp",
+    "image": "originals-f2-2025-2.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -380,7 +380,7 @@ window.LOWER = [
     "pitfall": "定义域缺失的点未必都是跳跃间断点。",
     "hint": "列出使对数或分母无意义的点。",
     "formula": "跳跃间断点的两个单侧极限均有限且不相等。",
-    "image": "originals/f2-2023-3.webp",
+    "image": "originals-f2-2023-3.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -409,7 +409,7 @@ window.LOWER = [
     "pitfall": "极限存在还需函数值存在并与该极限相等，才能称为连续。",
     "hint": "把分子写成一个原函数的增量。",
     "formula": "当 f 连续时，(∫₀ˣ f(t)dt)′ = f(x)。",
-    "image": "originals/f2-2021-4.webp",
+    "image": "originals-f2-2021-4.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -438,7 +438,7 @@ window.LOWER = [
     "pitfall": "极限 2 描述的是二次项系数，与一阶导数不同。",
     "hint": "把 f(x) 写成 x² 与一个趋于 2 的因子的乘积。",
     "formula": "若商趋于正数，则其在充分小的去心邻域内恒正。",
-    "image": "originals/f2-2023-5.webp",
+    "image": "originals-f2-2023-5.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -467,7 +467,7 @@ window.LOWER = [
     "pitfall": "f(x²) 表示复合函数，与 [f(x)]² 不同。",
     "hint": "将两个分子项分别除以 x²。",
     "formula": "当 f(0)=0 且可导，lim(h→0) f(h)/h = f′(0)。",
-    "image": "originals/f2-2023-4.webp",
+    "image": "originals-f2-2023-4.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -496,7 +496,7 @@ window.LOWER = [
     "pitfall": "可导性要用 0 处补充的函数值计算差商。",
     "hint": "把指数函数展开到二阶。",
     "formula": "f(a+h)=f(a)+f′(a)h+o(h)。",
-    "image": "originals/f2-2020-1.webp",
+    "image": "originals-f2-2020-1.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -520,7 +520,7 @@ window.LOWER = [
     "pitfall": "sin(t³) 的积分在 0 附近是四阶小量。",
     "hint": "连续时补上的函数值等于原函数的极限。",
     "formula": "lim(u→0) sin u/u = 1。",
-    "image": "originals/f2-2016-4.webp",
+    "image": "originals-f2-2016-4.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -555,7 +555,7 @@ window.LOWER = [
     "pitfall": "不能直接把 1 的无穷次幂当作 1。",
     "hint": "把连续条件写成右极限等于 eᵃ。",
     "formula": "ln(1+u) ∼ u；sin x = x−x³/6+o(x³)。",
-    "image": "originals/f2-2022-15.webp",
+    "image": "originals-f2-2022-15.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -595,7 +595,7 @@ window.LOWER = [
     "pitfall": "两侧导函数的极限相等之前，还要验证分段函数在拼接处连续。",
     "hint": "连续条件与导数条件会给出两个独立方程。",
     "formula": "可导必连续。连续拼接后检查左右差商。",
-    "image": "originals/f2-2021-12.webp",
+    "image": "originals-f2-2021-12.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -641,7 +641,7 @@ window.LOWER = [
     "pitfall": "约去 x+1 后，原函数在 −1 仍然无定义。",
     "hint": "先保留原定义域，再化简。",
     "formula": "在 x ≠ 0 时，x/|x| 取决于 x 的符号。",
-    "image": "originals/f2-2017-2.webp",
+    "image": "originals-f2-2017-2.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -670,7 +670,7 @@ window.LOWER = [
     "pitfall": "已经乘了 g′(x) 后，末尾的微分应为 dx。",
     "hint": "先写关于 t 的微分，再代入 dt。",
     "formula": "链式法则给出 (f∘g)′(x)=f′(g(x))g′(x)。",
-    "image": "originals/f3-2025-1.webp",
+    "image": "originals-f3-2025-1.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -694,7 +694,7 @@ window.LOWER = [
     "pitfall": "三阶导数取决于三次项，与二次项系数无关。",
     "hint": "观察将 x 替换成 −x 后函数是否改变。",
     "formula": "光滑偶函数在原点的奇数阶导数均为 0。",
-    "image": "originals/f3-2022-8.webp",
+    "image": "originals-f3-2022-8.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -721,7 +721,7 @@ window.LOWER = [
     "pitfall": "原题问的是 f′，从给出的原函数开始应求两次导数。",
     "hint": "先分清 F、f 和 f′。",
     "formula": "若 F′=f，则 f′=F″。",
-    "image": "originals/f3-2016-5.webp",
+    "image": "originals-f3-2016-5.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -751,7 +751,7 @@ window.LOWER = [
     "pitfall": "对 y 求导必须带上 y′。",
     "hint": "先用隐式求导求切线斜率，再用点斜式。",
     "formula": "y−y₀=k(x−x₀)。",
-    "image": "originals/f3-2022-6.webp",
+    "image": "originals-f3-2022-6.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -781,7 +781,7 @@ window.LOWER = [
     "pitfall": "乘积 x sin y 的导数包含两项。",
     "hint": "把含有 y′ 的项全部移到同一侧。",
     "formula": "若 F(x,y)=0 且 Fᵧ≠0，则 y′=−Fₓ/Fᵧ。",
-    "image": "originals/f3-2025-9.webp",
+    "image": "originals-f3-2025-9.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -807,7 +807,7 @@ window.LOWER = [
     "pitfall": "第二次对 t 求导后仍需除以 dx/dt。",
     "hint": "对 x 的微分算子可以写成 t·d/dt。",
     "formula": "d²y/dx² = [d(dy/dx)/dt]/(dx/dt)。",
-    "image": "originals/f3-2023-8.webp",
+    "image": "originals-f3-2023-8.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -836,7 +836,7 @@ window.LOWER = [
     "pitfall": "二次项系数须再乘 2! 才是二阶导数。",
     "hint": "先把原极限改写为 f(x)/x² 的极限。",
     "formula": "f(x)=f(0)+f′(0)x+f″(0)x²/2+o(x²)。",
-    "image": "originals/f3-2024-5.webp",
+    "image": "originals-f3-2024-5.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -880,7 +880,7 @@ window.LOWER = [
     "pitfall": "若先代 x=0 再求导，会丢失含 x 的项对下一阶导数的贡献。",
     "hint": "第一次求导后，保留原导数关系再求一次导数。",
     "formula": "(eʸ)′=eʸy′。",
-    "image": "originals/f3-2024-14.webp",
+    "image": "originals-f3-2024-14.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -920,7 +920,7 @@ window.LOWER = [
     "pitfall": "若过早令 t=0，一阶导数会被当成常数而无法继续求导。",
     "hint": "保留含 t 的一阶导数表达式。",
     "formula": "d/dx = (1/x′(t)) d/dt。",
-    "image": "originals/f3-2022-12.webp",
+    "image": "originals-f3-2022-12.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   },
   {
@@ -969,7 +969,7 @@ window.LOWER = [
     "pitfall": "二阶导数不能直接用 y″(t)/x″(t) 计算。",
     "hint": "分别求 x、y 对 t 的一阶导数。",
     "formula": "dy/dx=y′(t)/x′(t)；d²y/dx²=(dy/dx)′ₜ/x′(t)。",
-    "image": "originals/f3-2025-13.webp",
+    "image": "originals-f3-2025-13.webp",
     "reviewStatus": "已对照原卷，解析独立推导"
   }
 ];

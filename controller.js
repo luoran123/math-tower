@@ -12,7 +12,7 @@ function play(){
   const fields=q.steps.map((st,j)=>`<div class="stepblock"><label class="fieldlabel" for="v${j}">${st.label}</label>${st.options?st.options.map((opt,k)=>`<button class="choice ${u.values[j]===opt?'sel':''}" data-act="choose" data-j="${j}" data-k="${k}" ${u.submitted?'disabled':''}><b>${String.fromCharCode(65+k)}</b>${opt}</button>`).join(''):`<input class="field" id="v${j}" data-step="${j}" value="${escapeText(u.values[j])}" ${u.submitted?'readonly':''}>${u.submitted?'':`<div class="keys">${['/','√','^','_','∫','lim','→','π','∞','(',')'].map(v=>act(v,'symbol','',`data-j="${j}" data-v="${v}"`)).join('')}</div>`}`}</div>`).join('');
   const ref=q.steps.map(x=>x.answer).join('；');
   const feedback=u.submitted?`<div class="feedback ${u.results[u.i]?.ok?'':'miss'} mt"><h3>${u.judged?(u.results[u.i].ok?'回答正确':'已记入错题本'):'请核对解题过程'}</h3><p><b>参考答案</b>　${ref}</p><p>${q.solution}</p><p><b>易错点</b>　${q.pitfall}</p>${u.judged?`<p>本题 +${u.results[u.i].xp} XP</p>${act(u.i+1===u.ids.length?'查看结算':'下一题','advance','primary')}`:`<p>请对照以上步骤自评，记录会标为自评。</p>${act('过程与结果一致','selfok')}${act('仍需复习','selfno')}`}</div>`:'';
-  return `<div class="narrow stack">${title(R.floors[q.floor-1][0],`${u.mode==='stage'?R.stages[u.s]:'复习训练'} · 第 ${u.i+1} / ${u.ids.length} 题`)}${progress(u.i+1,u.ids.length)}<section class="box"><div class="sectionline"><span class="tag">${R.types[q.type]} · ${q.topic}</span>${act(S.book.includes(q.id)?'已收藏':'☆ 收藏','bookmark','btnlink')}</div><p class="answer mt">${q.stem}</p><p class="source">${source(q)}</p>${q.image?`<details><summary>查看原卷题面</summary><img class="answerimg" src="${escapeText(q.image)}" alt="本题原卷截图"></details>`:''}${fields}${q.type==='proof'?`<label for="proof">我的证明</label><textarea id="proof" class="field" data-step="proof" ${u.submitted?'readonly':''}>${escapeText(u.values.proof)}</textarea>`:''}<div class="tools mt">${Object.entries(helpers).map(([k,[label]])=>act(label,'help','sub',`data-k="${k}" ${u.submitted?'disabled':''}`)).join('')}</div>${u.helps.map(k=>`<p class="helper">${helpers[k][1]}</p>`).join('')}${feedback||act('提交作答','submit','primary mt')}</section></div>`
+  return `<div class="narrow stack">${title(R.floors[q.floor-1][0],`${u.mode==='stage'?R.stages[u.s]:'复习训练'} · 第 ${u.i+1} / ${u.ids.length} 题`)}${progress(u.i+1,u.ids.length)}<section class="box"><div class="sectionline"><span class="tag">${R.types[q.type]} · ${q.topic}</span>${act(S.book.includes(q.id)?'已收藏':'☆ 收藏','bookmark','btnlink')}</div><p class="answer mt">${q.stem}</p><p class="source">${source(q)}</p>${q.image?`<details><summary>查看原卷题面</summary><img loading="lazy" decoding="async" class="answerimg" src="${escapeText(q.image)}" alt="本题原卷截图"></details>`:''}${fields}${q.type==='proof'?`<label for="proof">我的证明</label><textarea id="proof" class="field" data-step="proof" ${u.submitted?'readonly':''}>${escapeText(u.values.proof)}</textarea>`:''}<div class="tools mt">${Object.entries(helpers).map(([k,[label]])=>act(label,'help','sub',`data-k="${k}" ${u.submitted?'disabled':''}`)).join('')}</div>${u.helps.map(k=>`<p class="helper">${helpers[k][1]}</p>`).join('')}${feedback||act('提交作答','submit','primary mt')}</section></div>`
 }
 function judge(ok,self){const u=S.session;if(!u||u.judged)return;const id=u.ids[u.i],day=R.day(),aided=u.helps.length>0,xp=ok?(aided||self?10:20):3;
   const r={id,day,ok,self,aided,xp};S.log.push(r);u.results.push(r);S.xp+=xp;u.judged=true;
@@ -56,3 +56,12 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
  }});
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});render();
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+document.addEventListener('click',async event=>{
+  const button=event.target.closest('#offline-all');
+  if(!button)return;
+  if(!navigator.serviceWorker?.controller)return toast('请联网刷新网页后重试');
+  const channel=new MessageChannel();
+  button.disabled=true;button.textContent='正在下载题图…';
+  channel.port1.onmessage=e=>{button.disabled=false;button.textContent=e.data?'离线题图已就绪':'重试下载离线题图';channel.port1.close()};
+  navigator.serviceWorker.controller.postMessage('cache-pictures',[channel.port2]);
+});

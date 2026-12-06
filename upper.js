@@ -6,7 +6,7 @@
   const choice = (options, index) => [pick('选择正确选项', options, index)];
   function question(floor, year, page, number, points, type, topic, stem, steps, solution, pitfall, hint, formula) {
     const id = 'u' + year + '-' + number;
-    bank.push({ id, floor, year, page, no: String(number), points, image: 'questions/' + id + '.webp',
+    bank.push({ id, floor, year, page, no: String(number), points, image: 'questions-' + id + '.webp',
       type, topic, stem, steps, solution, pitfall, hint, formula });
   }
 
