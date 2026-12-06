@@ -1,0 +1,1 @@
+const TOWER_CACHE='math-tower-luoran-fa807d14c7',TOWER_ASSETS=["./app.js", "./art.js", "./backup.js", "./controller.js", "./engine.js", "./exams.css", "./exams.js", "./icon-192.png", "./icon-512.png", "./index.html", "./lower.js", "./manifest.webmanifest", "./qr.png", "./style.css", "./tower.webp", "./upper.js"];
